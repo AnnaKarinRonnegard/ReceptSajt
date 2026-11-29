@@ -8,7 +8,6 @@
   --m-space-medium: 2rem;
   --m-space-small: 1.125rem;
   /*** font-size ***/
-  --fs-large: 1.5rem;
   --fs-medium: 1.25rem;
   --fs-small: 1.0625;
   /*** font-weight ***/
@@ -57,8 +56,7 @@ svg {
 /***** BASIC SETTINGS *****/
 
 h2 {
-  font-size: var(--fs-large);
-  font-weight: var(--fw-medium);
+  font-size: clamp(1.0625rem , 1.3dvw, 1.2rem);
 }
 
 span {
@@ -210,7 +208,7 @@ button {
   font-family:
     "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
-  font-size: var(--fs-large);
+  font-size: clamp(1.125rem , 1.15dvw, 1.625rem);
   margin-inline: var(--m-space-medium);
   margin-block-end: var(--m-space-medium);
 }

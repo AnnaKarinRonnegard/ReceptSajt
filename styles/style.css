@@ -69,12 +69,16 @@ h3 {
 /***SPECIFIC SETTINGS ***/
 
 h1 {
-  font-size: 2.1875rem;
+  font-size: clamp(1.5rem , 3dvw, 2.125rem)
 }
 
 h2,
 h3 {
-  font-size: 1.25rem;
+  font-size: clamp(1.25rem , 1.25dvw, 1.625rem);
+}
+
+h2 {
+font-size: clamp(1.0625rem , 1.4dvw, 1.25rem);
 }
 
 p {

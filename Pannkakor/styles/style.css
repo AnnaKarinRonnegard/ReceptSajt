@@ -277,7 +277,7 @@ img {
   font-family:
     "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
-  font-size: 1.25rem;
+  font-size: clamp(1.125rem , 1.15dvw, 1.625rem);
 
   margin-block-end: var(--m-space-big);
 }
