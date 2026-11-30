@@ -6,8 +6,6 @@
   --m-space-medium: 2rem;
   --m-space-small: 1.5rem;
   --m-space-mini: 0.5rem;
-  /*** font-size ***/
-  --fs-large: 1.5rem;
   /*** color ***/
   --AK-white: oklch(99.1% 0.0001 271);
   --AK-black: oklch(24.3% 0.00003 271);
@@ -69,20 +67,20 @@ h3 {
 /***SPECIFIC SETTINGS ***/
 
 h1 {
-  font-size: clamp(1.5rem , 2.5dvw, 2.125rem)
+  font-size: clamp(1.5rem, 2.5dvw, 2.125rem);
 }
 
 h2,
 h3 {
-  font-size: clamp(1.25rem , 1.5dvw, 1.625rem);
+  font-size: clamp(1.25rem, 1.5dvw, 1.625rem);
 }
 
 h4 {
-font-size: clamp(1.0625rem , 1.2dvw, 1.25rem);
+  font-size: clamp(1.0625rem, 1.2dvw, 1.25rem);
 }
 
 p {
-  font-size: 1.0625rem;
+  font-size: clamp(1.0625rem, 1.2dvw, 1.25rem);
   margin-block: 0.0625rem; /* Lägger till margin mellan p-taggar, då de var borta */
   font-family:
     "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
@@ -106,7 +104,7 @@ nav {
 fieldset,
 legend {
   color: var(--AK-black);
-  font-size: 1.125rem;
+  font-size: clamp(1.125rem, 1.5dvw, 1.5rem);
 }
 
 .header-container {
@@ -115,7 +113,7 @@ legend {
 
 .nav-bar li,
 .section1-links li {
-  font-size: 1.5rem;
+  font-size: clamp(1.125rem, 1.5dvw, 1.5rem);
   list-style-type: none;
 }
 
@@ -162,11 +160,12 @@ legend {
 }
 
 .button1 {
+  font-size: clamp(1.0625rem, 1.2dvw, 1.25rem);
   border: 0.0625rem, solid, var(--AK-black);
   border-radius: 0.25rem;
   text-align: center;
-  padding-inline: 0.2rem;
-  padding-block: 0.1rem;
+  padding-inline: 0.4rem;
+  padding-block: 0.3rem;
 
   background-color: var(--AK-light-blue);
   color: var(--AK-black);
@@ -181,11 +180,12 @@ legend {
 }
 
 .button2 {
+  font-size: clamp(1.0625rem, 1.2dvw, 1.25rem);
   border: 0.0625rem, solid, var(--AK-black);
   border-radius: 0.25rem;
   text-align: center;
-  padding-inline: 0.2rem;
-  padding-block: 0.1rem;
+  padding-inline: 0.4rem;
+  padding-block: 0.3rem;
   background-color: oklch(from var(--AK-pink) 93.4% c h);
   color: var(--AK-black);
   cursor: pointer;
@@ -281,12 +281,18 @@ legend {
   :hover {
     cursor: pointer;
   }
+  li {
+    margin-inline-start: 0.5rem;
+  }
 }
 
 @media (min-width: 768px) {
   .section1-links {
     flex-direction: row;
     justify-content: space-between;
+  }
+  li {
+    margin: 0;
   }
 }
 
@@ -335,7 +341,7 @@ legend {
   flex-direction: column;
   a {
     margin-block: 0.5rem;
-    font-size: 1.0625rem;
+    font-size: clamp(1.0625rem, 1.2dvw, 1.25rem);
     font-family:
       "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
       "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
@@ -352,6 +358,7 @@ legend {
 }
 
 .button3 {
+  font-size: clamp(1.0625rem, 1.2dvw, 1.25rem);
   width: 10ch;
   border: 0.0625rem, solid, var(--AK-black);
   border-radius: 0.25rem;
