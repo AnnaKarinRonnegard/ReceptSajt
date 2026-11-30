@@ -6,6 +6,8 @@
   --m-space-medium: 2rem;
   --m-space-small: 1.5rem;
   --m-space-mini: 0.5rem;
+  /*** font-size ***/
+  --fs-large :clamp(1.5rem, 2.5dvw, 2.125rem);
   /*** color ***/
   --AK-white: oklch(99.1% 0.0001 271);
   --AK-black: oklch(24.3% 0.00003 271);
@@ -67,7 +69,7 @@ h3 {
 /***SPECIFIC SETTINGS ***/
 
 h1 {
-  font-size: clamp(1.5rem, 2.5dvw, 2.125rem);
+  font-size: var(--fs-large);
 }
 
 h2,
